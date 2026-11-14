@@ -19,7 +19,7 @@ naming
 import calendar
 from csv import reader
 import datetime
-from datetime import timedelta
+#from datetime import timedelta
 #from decimal import *
 import math
 import sys
@@ -40,7 +40,7 @@ from config import (
 from utility import (
     get_num_workout_days,
     convert_to_mins,
-    convert_date_to_unixdays,
+    convert_date_to_unixdate,
     convert_date_to_week,
     convert_date,
     counter_report,
@@ -49,7 +49,8 @@ from utility import (
     get_track_info,
     measure_time,
     timer_counter,
-    unixday_now
+    unixday_now,
+    convert_unixdays_to_date_str
     )
 
 
@@ -87,6 +88,9 @@ STANDARD_RPT_DATA = ("bmi    bmin  bct    elev    bmph    bmax      cal   "
 STANDARD_RPT_HEADING = f"year  mo     {STANDARD_RPT_DATA}"
 STANDARD_RPT_HEADING_WK = f"year  wk     {STANDARD_RPT_DATA}"
 INTERVAL_RPT_HEADING = f"Interval      {STANDARD_RPT_DATA}"
+
+MAINT_RPT_HEADING = "Event                                         Date         Days Miles"
+
 
 # just want 1-12. this is month # not how many months anything goes back
 rpt_months = range(1, 13)
@@ -127,12 +131,15 @@ def get_maint_event_data():
             # skip commented items
             if line[0][0] == "#":
                 continue
-            # create unixdays from the yr mo day data
-            unix_days = convert_date_to_unixdays(
-                datetime.datetime(
+
+            # python date for the event
+            event_date = datetime.datetime(
                     int(line[1]),
                     int(line[2]),
-                    int(line[3])))
+                    int(line[3]))
+
+            # create unix_days from event_date
+            unix_date = convert_date_to_unixdate(event_date)
 
             # original behavior- one entry per event type
             # assign to retval dict
@@ -142,7 +149,8 @@ def get_maint_event_data():
             # reval is now a list
             maint_event = {
                 'event': line[0],
-                'date': unix_days
+                'event_date': event_date,
+                'unix_date': unix_date
             }
             retval.append(maint_event)
 
@@ -845,7 +853,7 @@ def years_to_report_summary(df):
     # first day of YEARS_TO_REPORT years ago
     year_of_now = datetime.datetime.now().year
     date_start = datetime.datetime(year_of_now - YEARS_TO_REPORT, 1, 1)
-    unix_date_start = convert_date_to_unixdays(date_start)
+    unix_date_start = convert_date_to_unixdate(date_start)
 
     #rpt_days = range(unix_days_14,  unix_days_now)
     rpt_days = range(unix_date_start,  unix_days_now)
@@ -899,7 +907,7 @@ def years_to_report_summary(df):
         for _month in rpt_months:
 
             # see if this unixday is in the range
-            this_unixday = convert_date_to_unixdays(
+            this_unixday = convert_date_to_unixdate(
                 datetime.datetime(_year, _month, 1))
             if this_unixday not in rpt_days:
                 continue
@@ -1004,7 +1012,7 @@ def workout_operation(row, weights):
         print (e)
         print (row)
 
-    date_unixdays = convert_date_to_unixdays(
+    date_unixdays = convert_date_to_unixdate(
         datetime.datetime(row["Year"],
                             row["Month"],
                             row["Day"])
@@ -1592,6 +1600,125 @@ def interval_report(newdf):
         print("Expected Gym Days so far this "
               f"{_entity.title()}: {num_days[1]}")
 
+def maint_list_report(newdf, maint_events):
+    '''
+    report on this list of maint events
+    '''
+    day_of_now = convert_date_to_unixdate(datetime.datetime.now())
+
+    # report on the data
+    current_event = ''
+    early_date = 0
+    late_date = 0
+    first_pass = True
+    for _me in maint_events:
+        #print(_me)
+
+        # 1st record in this list is a special case
+        # we don't want to report anything
+        # but we want to get the event and date for the next pass
+        if first_pass:
+            early_date = _me['unix_date']
+            current_event = _me['event']
+            first_pass = False
+
+            # heading for first event
+            #print(f"{current_event}")
+            print(MAINT_RPT_HEADING)
+            continue
+
+        # existing event
+        if _me['event'] == current_event:
+            late_date = _me['unix_date']
+            maintenance_rpt(newdf, early_date, late_date, day_of_now, current_event)
+
+        # new event
+        else:
+            # report on last event to the present day
+            late_date = day_of_now
+            maintenance_rpt(newdf, early_date, late_date, day_of_now, current_event)
+
+            # blank line+heading
+            print()
+            #print(f"{_me['event']}")
+            print(MAINT_RPT_HEADING)
+
+            # nothing to report for the 1st record of a new event
+
+        # prepare for the next pass on the new event
+        current_event = _me['event']
+        early_date = _me['unix_date']
+
+    # will have one more line to do for the last event after exiting loop
+    #print("last line after loop")
+    late_date = day_of_now
+    maintenance_rpt(newdf, early_date, late_date, day_of_now)
+
+def chain_list_report(newdf, maint_events):
+    '''
+    report on this list of chain maint events
+    '''
+    day_of_now = convert_date_to_unixdate(datetime.datetime.now())
+
+    # report on the data
+    last_new_chain_date = 0
+    early_date = 0
+    late_date = 0
+    for _me in maint_events:
+        #print(_me)
+
+        # reject records older than 400 days for now
+        #if _me['unix_date'] < (day_of_now - 400):
+        #    continue
+
+        # new chain changes the report
+        if 'new chain' in _me['event']:
+
+            # report on the previous new chain if it exists
+            # kind of a complex thing, skip for now
+            if last_new_chain_date != 0:
+                early_date = last_new_chain_date
+                late_date = _me['unix_date']
+                maintenance_rpt(newdf, early_date, late_date, day_of_now, "chain replaced")
+
+            # capture data for when this chain was installed
+            last_new_chain_date = _me['unix_date']
+            # new chain event
+            print()
+            # need to format last_new_chain_date to a date
+            # it's an int now
+            # other places i use the df but there's no guarantee a df record exists for this date
+
+            # Consider converting the event_date which is already a Date
+            last_new_chain_date_str = convert_unixdays_to_date_str(last_new_chain_date)
+            print(f"{_me['event']} {last_new_chain_date_str}")
+
+            # heading for subsequent lube events
+            print(MAINT_RPT_HEADING)
+
+        # if not a new chain, it's a chain lube event for existing chain
+        else:
+
+            # if we haven't reported a new chain yet, this lube event has no context
+            if last_new_chain_date == 0:
+                continue
+
+            late_date = _me['unix_date']
+            # early_date is set from the previous event date
+            maintenance_rpt(newdf, early_date, late_date, day_of_now, "lube")
+
+        # prepare for the next pass on the new event
+        early_date = _me['unix_date']
+
+    # will have one more line to do for the last event after exiting loop
+    #print("last line after loop")
+    late_date = day_of_now
+    maintenance_rpt(newdf, early_date, late_date, day_of_now)
+
+    # report miles on this chain
+    maintenance_rpt(newdf, last_new_chain_date, late_date, day_of_now,"Chain Total")
+    print()
+
 
 @measure_time
 def maintenance_report(newdf):
@@ -1600,72 +1727,34 @@ def maintenance_report(newdf):
     '''
     print("")
     print("maintenance_report()")
-    heading = "Date       Days Miles"
-    #          2024/09/20    8   102
-
-    day_of_now = convert_date_to_unixdays(datetime.datetime.now())
 
     # read maint events from csv file
     # it is a list of dict
     maint_events = get_maint_event_data()
 
+    # chain events
+    # added space after chain to differentiate from chain2024 etc entries
+    chain_events = [me for me in maint_events if "chain " in me["event"]]
+    nonchain_events = [me for me in maint_events if "chain " not in me["event"]]
+
     # maint_events is a list
-    # sort by 'event' and then by date
-    sorted_maint_events = sorted(
-        maint_events,
-        key=lambda d: (d["event"], d['date'])
+    # sort by date
+    sorted_chain_events = sorted(
+        chain_events,
+        key=lambda d: (d['event_date'])
+        )
+    sorted_nonchain_events = sorted(
+        nonchain_events,
+        key=lambda d: (d["event"], d['event_date'])
         )
 
-    # report on the data
-    current_event = ''
-    early_date = 0
-    late_date = 0
-    first_pass = True
-    for _me in sorted_maint_events:
-        #print(_me)
-
-        # 1st record in this list is a special case
-        # we don't want to report anything
-        # but we want to get the event and date for the next pass
-        if first_pass:
-            early_date = _me['date']
-            current_event = _me['event']
-            first_pass = False
-
-            # heading for first event
-            print(f"{current_event}")
-            print(heading)
-            continue
-
-        # existing event
-        if _me['event'] == current_event:
-            late_date = _me['date']
-            maintenance_rpt(newdf, early_date, late_date, day_of_now)
-
-        # new event
-        else:
-            # report on last event to the present day
-            late_date = day_of_now
-            maintenance_rpt(newdf, early_date, late_date, day_of_now)
-
-            # blank line
-            print()
-            print(f"{_me['event']}")
-            print(heading)
-
-            # nothing to report for the 1st record of a new event
-
-        # prepare for the next pass on the new event
-        current_event = _me['event']
-        early_date = _me['date']
-
-    # will have one more line to do for the last event after exiting loop
-    #print("last line after loop")
-    late_date = day_of_now
-    maintenance_rpt(newdf, early_date, late_date, day_of_now)
+    # output the data for each list
+    chain_list_report(newdf, sorted_chain_events)
+    maint_list_report(newdf, sorted_nonchain_events)
 
 
-def maintenance_rpt(df, date1, date2, day_of_now):
+
+def maintenance_rpt(df, date1, date2, day_of_now, prepend_text=''):
     '''
     df is df to draw data from
     date1 is the earliest date
@@ -1676,7 +1765,9 @@ def maintenance_rpt(df, date1, date2, day_of_now):
 
     # get df to look match the date fields
     filtered_df = df[(df["Date_unixdays"] > date1) &
-              (df["Date_unixdays"] < date2)]
+              (df["Date_unixdays"] < date2) &
+              (df['Event'] == 'bike')
+              ]
 
     # total number of miles
     total_miles = filtered_df["Miles"].sum()
@@ -1686,9 +1777,9 @@ def maintenance_rpt(df, date1, date2, day_of_now):
     # if date2 is current, use slightly different output
     # widths match the size of the heading
     if date2 != day_of_now:
-        print(f"{last_date:<12} {number_of_days:4d} {total_miles:5.0f}")
+        print(f"{prepend_text:<45} {last_date:<12} {number_of_days:4d} {total_miles:5.0f}")
     else:
-        print(f"{"current":<12} {number_of_days:4d} {total_miles:5.0f}")
+        print(f"{prepend_text:<45} {"current":<12} {number_of_days:4d} {total_miles:5.0f}")
 
 
 

@@ -1,4 +1,4 @@
-Last Activity bike htc alt3
+Last Activity htc clubhouse-uinta-148thpl
 calling john_events(df)
  
 begin event_report()
@@ -535,51 +535,54 @@ Last 365 Days Bike by Date, None threshold 0
 2026/10/31         93.64        4.85  23.10    999 14.8      1.26    1.6  343   845     58w    39    50     7     8     129    190      52      21    55           20                     bike htc alt3
 2026/11/03         97.23       16.46  24.80    504 15.3      1.13    0.8  179   915     56w    35    52    35     4     121    183      51      28    90           18     bike kr-veterans park-104-124
 2026/11/05         95.64       15.29  24.80    574 15.6      1.09    0.9  211   926     57w    29    66    17    11     124    196      52      24    64           26     bike kr-veterans park-104-124
+2026/11/07         89.70        8.34  23.20    981 15.5      1.23    1.6  363   860      62     6    42    38    12     112    101      52      23    66           21                     bike htc alt3
+2026/11/09         91.20        9.65  23.10    986 15.2      1.27    1.6  353   853     60w    36    45    14    12     125    182      53      24    63           25                     bike htc alt3
+2026/11/10        159.50       14.36  40.70    774 15.3      1.03    0.7  175  1503     65w    84    76    29    12     128    371      53      25    63           22           bike kr-vet-124-104-vet
 
       Date  Time_Tot_Min Rest_60_Min  Miles  Elevi  Mph  Asc_Desc  Grade VAMi  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi         Descr
-2026/11/07          89.7        8.34   23.2    981 15.5      1.23    1.6  363   860      62     6    42    38    12     112    101      52      23    66              bike htc alt3
+2026/11/12         94.32        6.97   23.2    982 14.8      1.24    1.6  344   844     67w    26    45    20    12     119    142      51      29    85           22 bike htc alt3
 totals_report()
-sum miles: 14730.35
-count events: 532
+sum miles: 14817.35
+count events: 535
 median elev: 741
-median rest_60 min: 5.44
+median rest_60 min: 5.45
 Asc_Desc      q25/50/75: 1.1/1.2/1.3 min/max: 0.9/1.7
 Grade         q25/50/75: 0.8/1.0/1.6 min/max: 0.0/2.9
 Mph           q25/50/75: 14.4/15.2/15.7 min/max: 9.8/17.0
 Time_Tot_Min  q25/50/75:  90/ 95/126 min/max:  32/398
 VAMi          q25/50/75: 185/231/343 min/max:  72/586
 FB_Pi         q25/50/75:  10/ 21/ 39 min/max:   0/128
-FB_Vi         q25/50/75:  48/ 60/ 84 min/max:  17/186
+FB_Vi         q25/50/75:  47/ 60/ 83 min/max:  17/186
 FB_Mi         q25/50/75:  15/ 27/ 38 min/max:   3/ 97
 FB_Li         q25/50/75:   5/ 10/ 16 min/max:   0/ 49
 FB_AVGi       q25/50/75: 115/121/125 min/max:  99/135
-FB_CLi        q25/50/75: 129/166/236 min/max:  32/459
+FB_CLi        q25/50/75: 130/166/236 min/max:  32/459
 FB_RHRi       q25/50/75:  50/ 51/ 52 min/max:  46/ 59
 FB_HRVi       q25/50/75:  20/ 21/ 23 min/max:  13/ 29
-FB_Ri         q25/50/75:  53/ 62/ 67 min/max:  15/100
+FB_Ri         q25/50/75:  53/ 63/ 67 min/max:  15/100
 FB_HRV_NEXTi  q25/50/75:  19/ 21/ 23 min/max:  11/ 28
  
 totals_years [np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025), np.int64(2026)]
 Totals for 2026:
 totals_report()
-sum miles: 3378.15
-count events: 119
-median elev: 850
+sum miles: 3465.15
+count events: 122
+median elev: 858
 median rest_60 min: 10.43
 Asc_Desc      q25/50/75: 1.1/1.2/1.3 min/max: 1.0/1.3
 Grade         q25/50/75: 0.8/1.5/1.6 min/max: 0.6/1.9
-Mph           q25/50/75: 14.6/15.1/15.4 min/max: 10.3/16.7
+Mph           q25/50/75: 14.6/15.1/15.3 min/max: 10.3/16.7
 Time_Tot_Min  q25/50/75:  92/ 96/153 min/max:  33/216
-VAMi          q25/50/75: 182/288/342 min/max: 150/377
-FB_Pi         q25/50/75:   9/ 19/ 39 min/max:   0/128
-FB_Vi         q25/50/75:  44/ 57/ 76 min/max:  17/183
-FB_Mi         q25/50/75:  15/ 29/ 40 min/max:   3/ 97
-FB_Li         q25/50/75:   6/ 11/ 16 min/max:   0/ 49
-FB_AVGi       q25/50/75: 112/121/125 min/max:  99/133
-FB_CLi        q25/50/75: 125/177/222 min/max:  32/459
-FB_RHRi       q25/50/75:  49/ 50/ 52 min/max:  47/ 59
-FB_HRVi       q25/50/75:  20/ 21/ 23 min/max:  15/ 28
-FB_Ri         q25/50/75:  52/ 61/ 68 min/max:  15/ 99
+VAMi          q25/50/75: 181/288/343 min/max: 150/377
+FB_Pi         q25/50/75:   9/ 21/ 39 min/max:   0/128
+FB_Vi         q25/50/75:  44/ 56/ 76 min/max:  17/183
+FB_Mi         q25/50/75:  15/ 28/ 40 min/max:   3/ 97
+FB_Li         q25/50/75:   6/ 12/ 16 min/max:   0/ 49
+FB_AVGi       q25/50/75: 113/121/125 min/max:  99/133
+FB_CLi        q25/50/75: 127/178/222 min/max:  32/459
+FB_RHRi       q25/50/75:  49/ 50/ 53 min/max:  47/ 59
+FB_HRVi       q25/50/75:  20/ 21/ 23 min/max:  15/ 29
+FB_Ri         q25/50/75:  52/ 62/ 68 min/max:  15/ 99
 FB_HRV_NEXTi  q25/50/75:  19/ 21/ 22 min/max:  16/ 26
  
 Totals for 2025:
@@ -1377,50 +1380,52 @@ FB_HRV_NEXTi  q25/50/75: nan/nan/nan min/max: nan/nan
  2026 2026/10/10         97.21         6.28   23.1   1004 14.3      1.30    1.6   330   833    65ww    17    75    12     6     123    166      50      23    65           21 bike htc alt3
  2026 2026/10/17         90.00         8.00   23.1    947 15.4      1.26    1.6   345   858      77    31    44    15    12     123    165      49      25    77           20 bike htc alt3
  2026 2026/10/31         93.64         4.85   23.1    999 14.8      1.26    1.6   343   845     58w    39    50     7     8     129    190      52      21    55           20 bike htc alt3
+ 2026 2026/11/07         89.70         8.34   23.2    981 15.5      1.23    1.6   363   860      62     6    42    38    12     112    101      52      23    66           21 bike htc alt3
+ 2026 2026/11/09         91.20         9.65   23.1    986 15.2      1.27    1.6   353   853     60w    36    45    14    12     125    182      53      24    63           25 bike htc alt3
 
  Year       Date  Time_Tot_Min  Rest_60_Min  Miles  Elevi  Mph  Asc_Desc  Grade  VAMi  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi         Descr
- 2026 2026/11/07          89.7         8.34   23.2    981 15.5      1.23    1.6   363   860      62     6    42    38    12     112    101      52      23    66              bike htc alt3
+ 2026 2026/11/12         94.32         6.97   23.2    982 14.8      1.24    1.6   344   844     67w    26    45    20    12     119    142      51      29    85           22 bike htc alt3
 totals_report()
-sum miles: 1850.60
-count events: 80
+sum miles: 1896.90
+count events: 82
 median elev: 984
-median rest_60 min: 3.99
+median rest_60 min: 4.08
 Asc_Desc      q25/50/75: 1.2/1.3/1.3 min/max: 1.2/1.4
 Grade         q25/50/75: 1.6/1.6/1.7 min/max: 1.5/1.8
 Mph           q25/50/75: 14.8/15.2/15.5 min/max: 14.0/16.3
-Time_Tot_Min  q25/50/75:  90/ 92/ 93 min/max:  85/ 99
+Time_Tot_Min  q25/50/75:  90/ 92/ 94 min/max:  85/ 99
 VAMi          q25/50/75: 343/350/360 min/max: 304/384
 FB_Pi         q25/50/75:   9/ 21/ 31 min/max:   0/ 60
-FB_Vi         q25/50/75:  42/ 51/ 60 min/max:  27/102
-FB_Mi         q25/50/75:  10/ 16/ 29 min/max:   4/ 52
-FB_Li         q25/50/75:   4/  6/ 10 min/max:   0/ 27
+FB_Vi         q25/50/75:  42/ 51/ 59 min/max:  27/102
+FB_Mi         q25/50/75:  10/ 16/ 28 min/max:   4/ 52
+FB_Li         q25/50/75:   4/  7/ 12 min/max:   0/ 27
 FB_AVGi       q25/50/75: 116/123/127 min/max: 104/134
-FB_CLi        q25/50/75: 115/146/168 min/max:  66/220
+FB_CLi        q25/50/75: 116/146/168 min/max:  66/220
 FB_RHRi       q25/50/75:  50/ 52/ 52 min/max:  46/ 59
-FB_HRVi       q25/50/75:  19/ 21/ 23 min/max:  13/ 27
+FB_HRVi       q25/50/75:  19/ 21/ 23 min/max:  13/ 29
 FB_Ri         q25/50/75:  52/ 58/ 67 min/max:  15/ 88
-FB_HRV_NEXTi  q25/50/75:  19/ 20/ 21 min/max:  11/ 28
+FB_HRV_NEXTi  q25/50/75:  19/ 21/ 22 min/max:  11/ 28
  
 totals_years [np.int64(2024), np.int64(2025), np.int64(2026)]
 Totals for 2026:
 totals_report()
-sum miles: 880.00
-count events: 38
-median elev: 988
-median rest_60 min: 6.30
+sum miles: 926.30
+count events: 40
+median elev: 986
+median rest_60 min: 6.39
 Asc_Desc      q25/50/75: 1.2/1.3/1.3 min/max: 1.2/1.3
 Grade         q25/50/75: 1.6/1.6/1.7 min/max: 1.6/1.8
-Mph           q25/50/75: 14.5/14.9/15.2 min/max: 14.0/15.5
+Mph           q25/50/75: 14.6/14.9/15.2 min/max: 14.0/15.5
 Time_Tot_Min  q25/50/75:  91/ 93/ 95 min/max:  90/ 99
-VAMi          q25/50/75: 337/344/352 min/max: 304/377
-FB_Pi         q25/50/75:   7/ 24/ 38 min/max:   0/ 60
-FB_Vi         q25/50/75:  41/ 50/ 58 min/max:  27/ 75
+VAMi          q25/50/75: 338/344/352 min/max: 304/377
+FB_Pi         q25/50/75:   8/ 26/ 37 min/max:   0/ 60
+FB_Vi         q25/50/75:  42/ 49/ 58 min/max:  27/ 75
 FB_Mi         q25/50/75:  12/ 18/ 35 min/max:   4/ 52
 FB_Li         q25/50/75:   5/  8/ 12 min/max:   1/ 27
 FB_AVGi       q25/50/75: 112/123/127 min/max: 104/133
-FB_CLi        q25/50/75: 104/160/184 min/max:  66/220
+FB_CLi        q25/50/75: 105/160/184 min/max:  66/220
 FB_RHRi       q25/50/75:  50/ 52/ 53 min/max:  48/ 59
-FB_HRVi       q25/50/75:  19/ 21/ 23 min/max:  17/ 25
+FB_HRVi       q25/50/75:  19/ 21/ 23 min/max:  17/ 29
 FB_Ri         q25/50/75:  52/ 58/ 67 min/max:  15/ 88
 FB_HRV_NEXTi  q25/50/75:  19/ 21/ 21 min/max:  17/ 25
  
@@ -2326,25 +2331,26 @@ FB_HRV_NEXTi  q25/50/75: nan/nan/nan min/max: nan/nan
  2026 2026/10/02        155.44        16.15   40.1    786 15.5      1.14    0.7   174  1487     67w    77    92    25     8     128    365      49      22    66           21 bike kr-vet-124-104-vet
  2026 2026/10/07        154.57        15.67   39.9    786 15.5      1.08    0.7   179  1484     66w    38    92    50    17     118    261      50      23    62           24 bike kr-vet-124-104-vet
  2026 2026/10/12        156.70        15.46   40.0    767 15.3      1.08    0.7   169  1478     72w    18   117    42    16     117    243      52      21    15           20 bike kr-vet-124-104-vet
+ 2026 2026/10/16        157.44        16.62   40.0    873 15.2      1.18    0.8   188  1476     53w    49   103    33    17     123    316      49      26    87           25 bike kr-vet-124-104-vet
 
  Year       Date  Time_Tot_Min  Rest_60_Min  Miles  Elevi  Mph  Asc_Desc  Grade  VAMi  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                   Descr
- 2026 2026/10/16        157.44        16.62   40.0    873 15.2      1.18    0.8   188  1476     53w    49   103    33    17     123    316      49      26    87           25 bike kr-vet-124-104-vet
+ 2026 2026/11/10         159.5        14.36   40.7    774 15.3      1.03    0.7   175  1503     65w    84    76    29    12     128    371      53      25    63           22 bike kr-vet-124-104-vet
 totals_report()
-sum miles: 1600.50
-count events: 40
-median elev: 822
-median rest_60 min: 8.23
+sum miles: 1641.20
+count events: 41
+median elev: 820
+median rest_60 min: 8.32
 Asc_Desc      q25/50/75: 1.0/1.1/1.1 min/max: 1.0/1.2
 Grade         q25/50/75: 0.7/0.8/0.8 min/max: 0.7/0.9
 Mph           q25/50/75: 15.3/15.5/15.9 min/max: 14.5/16.7
-Time_Tot_Min  q25/50/75: 151/155/157 min/max: 143/169
-VAMi          q25/50/75: 176/182/198 min/max: 163/247
-FB_Pi         q25/50/75:  11/ 18/ 45 min/max:   0/ 79
-FB_Vi         q25/50/75:  78/ 97/106 min/max:  48/121
-FB_Mi         q25/50/75:  32/ 42/ 60 min/max:  20/ 77
-FB_Li         q25/50/75:  12/ 17/ 24 min/max:   7/ 49
-FB_AVGi       q25/50/75: 113/117/121 min/max: 107/128
-FB_CLi        q25/50/75: 185/241/273 min/max: 139/365
+Time_Tot_Min  q25/50/75: 152/155/157 min/max: 143/169
+VAMi          q25/50/75: 175/182/195 min/max: 163/247
+FB_Pi         q25/50/75:  11/ 18/ 45 min/max:   0/ 84
+FB_Vi         q25/50/75:  77/ 93/106 min/max:  48/121
+FB_Mi         q25/50/75:  30/ 41/ 58 min/max:  20/ 77
+FB_Li         q25/50/75:  12/ 17/ 23 min/max:   7/ 49
+FB_AVGi       q25/50/75: 113/117/122 min/max: 107/128
+FB_CLi        q25/50/75: 187/243/274 min/max: 139/371
 FB_RHRi       q25/50/75:  49/ 50/ 52 min/max:  48/ 53
 FB_HRVi       q25/50/75:  21/ 22/ 23 min/max:  18/ 26
 FB_Ri         q25/50/75:  54/ 61/ 67 min/max:  15/ 89
@@ -2353,25 +2359,25 @@ FB_HRV_NEXTi  q25/50/75:  20/ 21/ 22 min/max:  18/ 25
 totals_years [np.int64(2024), np.int64(2025), np.int64(2026)]
 Totals for 2026:
 totals_report()
-sum miles: 723.40
-count events: 18
+sum miles: 764.10
+count events: 19
 median elev: 786
-median rest_60 min: 14.38
+median rest_60 min: 14.36
 Asc_Desc      q25/50/75: 1.1/1.1/1.1 min/max: 1.0/1.2
 Grade         q25/50/75: 0.7/0.7/0.8 min/max: 0.7/0.9
 Mph           q25/50/75: 15.2/15.3/15.6 min/max: 14.5/15.9
 Time_Tot_Min  q25/50/75: 155/157/158 min/max: 152/169
 VAMi          q25/50/75: 172/178/182 min/max: 163/218
-FB_Pi         q25/50/75:  14/ 20/ 48 min/max:   0/ 79
-FB_Vi         q25/50/75:  89/103/110 min/max:  48/121
-FB_Mi         q25/50/75:  33/ 42/ 56 min/max:  20/ 71
-FB_Li         q25/50/75:  15/ 18/ 26 min/max:   7/ 49
+FB_Pi         q25/50/75:  14/ 21/ 51 min/max:   0/ 84
+FB_Vi         q25/50/75:  83/103/108 min/max:  48/121
+FB_Mi         q25/50/75:  31/ 41/ 56 min/max:  20/ 71
+FB_Li         q25/50/75:  14/ 17/ 26 min/max:   7/ 49
 FB_AVGi       q25/50/75: 114/117/122 min/max: 108/128
-FB_CLi        q25/50/75: 232/246/291 min/max: 161/365
+FB_CLi        q25/50/75: 233/247/306 min/max: 161/371
 FB_RHRi       q25/50/75:  49/ 50/ 52 min/max:  48/ 53
 FB_HRVi       q25/50/75:  21/ 22/ 22 min/max:  18/ 26
 FB_Ri         q25/50/75:  57/ 62/ 67 min/max:  15/ 89
-FB_HRV_NEXTi  q25/50/75:  19/ 21/ 21 min/max:  18/ 25
+FB_HRV_NEXTi  q25/50/75:  20/ 21/ 22 min/max:  18/ 25
  
 Totals for 2025:
 totals_report()
@@ -3279,51 +3285,52 @@ Last 365 Days Bike by Date, None threshold 35
 2026/10/07        154.57        15.67   39.9    786 15.5      1.08    0.7   179  1484     66w    38    92    50    17     118    261      50      23    62           24        bike kr-vet-124-104-vet
 2026/10/12        156.70        15.46   40.0    767 15.3      1.08    0.7   169  1478     72w    18   117    42    16     117    243      52      21    15           20        bike kr-vet-124-104-vet
 2026/10/16        157.44        16.62   40.0    873 15.2      1.18    0.8   188  1476     53w    49   103    33    17     123    316      49      26    87           25        bike kr-vet-124-104-vet
+2026/10/19        185.70        15.83   42.3   2051 13.7      1.31    1.8   356  1503     55w    15   124    85    10     115    260      51      22    52           21  bike walmart 136th-table mesa
 
-      Date  Time_Tot_Min  Rest_60_Min  Miles  Elevi  Mph  Asc_Desc  Grade  VAMi  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                         Descr
-2026/10/19         185.7        15.83   42.3   2051 13.7      1.31    1.8   356  1503     55w    15   124    85    10     115    260      51      22    52           21 bike walmart 136th-table mesa
+      Date  Time_Tot_Min  Rest_60_Min  Miles  Elevi  Mph  Asc_Desc  Grade  VAMi  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                   Descr
+2026/11/10         159.5        14.36   40.7    774 15.3      1.03    0.7   175  1503     65w    84    76    29    12     128    371      53      25    63           22 bike kr-vet-124-104-vet
 totals_report()
-sum miles: 5483.90
-count events: 128
-median elev: 982
-median rest_60 min: 7.44
-Asc_Desc      q25/50/75: 1.1/1.2/1.3 min/max: 1.0/1.6
+sum miles: 5524.60
+count events: 129
+median elev: 978
+median rest_60 min: 7.45
+Asc_Desc      q25/50/75: 1.1/1.1/1.3 min/max: 1.0/1.6
 Grade         q25/50/75: 0.7/0.9/1.8 min/max: 0.6/2.9
 Mph           q25/50/75: 14.8/15.3/15.7 min/max: 12.2/16.7
-Time_Tot_Min  q25/50/75: 152/162/174 min/max: 139/398
+Time_Tot_Min  q25/50/75: 152/161/174 min/max: 139/398
 VAMi          q25/50/75: 178/226/362 min/max: 126/586
 FB_Pi         q25/50/75:  18/ 38/ 63 min/max:   0/128
-FB_Vi         q25/50/75:  83/100/117 min/max:  48/186
-FB_Mi         q25/50/75:  30/ 41/ 57 min/max:  12/ 97
+FB_Vi         q25/50/75:  81/ 99/117 min/max:  48/186
+FB_Mi         q25/50/75:  29/ 41/ 57 min/max:  12/ 97
 FB_Li         q25/50/75:   9/ 16/ 22 min/max:   0/ 49
 FB_AVGi       q25/50/75: 116/120/125 min/max: 103/135
-FB_CLi        q25/50/75: 234/283/351 min/max: 139/459
+FB_CLi        q25/50/75: 234/290/356 min/max: 139/459
 FB_RHRi       q25/50/75:  49/ 50/ 52 min/max:  46/ 56
-FB_HRVi       q25/50/75:  20/ 22/ 23 min/max:  14/ 28
+FB_HRVi       q25/50/75:  20/ 22/ 24 min/max:  14/ 28
 FB_Ri         q25/50/75:  53/ 61/ 68 min/max:  15/100
 FB_HRV_NEXTi  q25/50/75:  19/ 21/ 22 min/max:  16/ 27
  
 totals_years [np.int64(2023), np.int64(2024), np.int64(2025), np.int64(2026)]
 Totals for 2026:
 totals_report()
-sum miles: 1410.70
-count events: 33
-median elev: 873
-median rest_60 min: 14.23
+sum miles: 1451.40
+count events: 34
+median elev: 869
+median rest_60 min: 14.29
 Asc_Desc      q25/50/75: 1.1/1.1/1.3 min/max: 1.0/1.3
 Grade         q25/50/75: 0.7/0.8/1.6 min/max: 0.6/1.8
 Mph           q25/50/75: 14.9/15.2/15.5 min/max: 13.7/15.9
 Time_Tot_Min  q25/50/75: 156/159/177 min/max: 152/216
-VAMi          q25/50/75: 174/181/339 min/max: 150/375
-FB_Pi         q25/50/75:  15/ 32/ 63 min/max:   0/128
-FB_Vi         q25/50/75:  80/103/116 min/max:  48/183
-FB_Mi         q25/50/75:  34/ 46/ 66 min/max:  20/ 97
-FB_Li         q25/50/75:  11/ 17/ 27 min/max:   0/ 49
+VAMi          q25/50/75: 174/180/338 min/max: 150/375
+FB_Pi         q25/50/75:  15/ 35/ 63 min/max:   0/128
+FB_Vi         q25/50/75:  79/ 98/115 min/max:  48/183
+FB_Mi         q25/50/75:  33/ 44/ 64 min/max:  20/ 97
+FB_Li         q25/50/75:  11/ 16/ 26 min/max:   0/ 49
 FB_AVGi       q25/50/75: 114/120/124 min/max: 103/133
-FB_CLi        q25/50/75: 236/261/351 min/max: 157/459
-FB_RHRi       q25/50/75:  49/ 49/ 50 min/max:  47/ 53
-FB_HRVi       q25/50/75:  20/ 21/ 22 min/max:  18/ 26
-FB_Ri         q25/50/75:  53/ 60/ 69 min/max:  15/ 99
+FB_CLi        q25/50/75: 237/267/356 min/max: 157/459
+FB_RHRi       q25/50/75:  49/ 50/ 50 min/max:  47/ 53
+FB_HRVi       q25/50/75:  20/ 22/ 23 min/max:  18/ 26
+FB_Ri         q25/50/75:  54/ 60/ 68 min/max:  15/ 99
 FB_HRV_NEXTi  q25/50/75:  19/ 21/ 21 min/max:  18/ 25
  
 Totals for 2025:
@@ -3745,25 +3752,26 @@ FB_HRV_NEXTi  q25/50/75: nan/nan/nan min/max: nan/nan
  2026 2026/10/02        155.44        16.15   40.1    786 15.5      1.14    0.7   174  1487     67w    77    92    25     8     128    365      49      22    66           21 bike kr-vet-124-104-vet
  2026 2026/10/07        154.57        15.67   39.9    786 15.5      1.08    0.7   179  1484     66w    38    92    50    17     118    261      50      23    62           24 bike kr-vet-124-104-vet
  2026 2026/10/12        156.70        15.46   40.0    767 15.3      1.08    0.7   169  1478     72w    18   117    42    16     117    243      52      21    15           20 bike kr-vet-124-104-vet
+ 2026 2026/10/16        157.44        16.62   40.0    873 15.2      1.18    0.8   188  1476     53w    49   103    33    17     123    316      49      26    87           25 bike kr-vet-124-104-vet
 
  Year       Date  Time_Tot_Min  Rest_60_Min  Miles  Elevi  Mph  Asc_Desc  Grade  VAMi  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                   Descr
- 2026 2026/10/16        157.44        16.62   40.0    873 15.2      1.18    0.8   188  1476     53w    49   103    33    17     123    316      49      26    87           25 bike kr-vet-124-104-vet
+ 2026 2026/11/10         159.5        14.36   40.7    774 15.3      1.03    0.7   175  1503     65w    84    76    29    12     128    371      53      25    63           22 bike kr-vet-124-104-vet
 totals_report()
-sum miles: 1600.50
-count events: 40
-median elev: 822
-median rest_60 min: 8.23
+sum miles: 1641.20
+count events: 41
+median elev: 820
+median rest_60 min: 8.32
 Asc_Desc      q25/50/75: 1.0/1.1/1.1 min/max: 1.0/1.2
 Grade         q25/50/75: 0.7/0.8/0.8 min/max: 0.7/0.9
 Mph           q25/50/75: 15.3/15.5/15.9 min/max: 14.5/16.7
-Time_Tot_Min  q25/50/75: 151/155/157 min/max: 143/169
-VAMi          q25/50/75: 176/182/198 min/max: 163/247
-FB_Pi         q25/50/75:  11/ 18/ 45 min/max:   0/ 79
-FB_Vi         q25/50/75:  78/ 97/106 min/max:  48/121
-FB_Mi         q25/50/75:  32/ 42/ 60 min/max:  20/ 77
-FB_Li         q25/50/75:  12/ 17/ 24 min/max:   7/ 49
-FB_AVGi       q25/50/75: 113/117/121 min/max: 107/128
-FB_CLi        q25/50/75: 185/241/273 min/max: 139/365
+Time_Tot_Min  q25/50/75: 152/155/157 min/max: 143/169
+VAMi          q25/50/75: 175/182/195 min/max: 163/247
+FB_Pi         q25/50/75:  11/ 18/ 45 min/max:   0/ 84
+FB_Vi         q25/50/75:  77/ 93/106 min/max:  48/121
+FB_Mi         q25/50/75:  30/ 41/ 58 min/max:  20/ 77
+FB_Li         q25/50/75:  12/ 17/ 23 min/max:   7/ 49
+FB_AVGi       q25/50/75: 113/117/122 min/max: 107/128
+FB_CLi        q25/50/75: 187/243/274 min/max: 139/371
 FB_RHRi       q25/50/75:  49/ 50/ 52 min/max:  48/ 53
 FB_HRVi       q25/50/75:  21/ 22/ 23 min/max:  18/ 26
 FB_Ri         q25/50/75:  54/ 61/ 67 min/max:  15/ 89
@@ -3772,25 +3780,25 @@ FB_HRV_NEXTi  q25/50/75:  20/ 21/ 22 min/max:  18/ 25
 totals_years [np.int64(2024), np.int64(2025), np.int64(2026)]
 Totals for 2026:
 totals_report()
-sum miles: 723.40
-count events: 18
+sum miles: 764.10
+count events: 19
 median elev: 786
-median rest_60 min: 14.38
+median rest_60 min: 14.36
 Asc_Desc      q25/50/75: 1.1/1.1/1.1 min/max: 1.0/1.2
 Grade         q25/50/75: 0.7/0.7/0.8 min/max: 0.7/0.9
 Mph           q25/50/75: 15.2/15.3/15.6 min/max: 14.5/15.9
 Time_Tot_Min  q25/50/75: 155/157/158 min/max: 152/169
 VAMi          q25/50/75: 172/178/182 min/max: 163/218
-FB_Pi         q25/50/75:  14/ 20/ 48 min/max:   0/ 79
-FB_Vi         q25/50/75:  89/103/110 min/max:  48/121
-FB_Mi         q25/50/75:  33/ 42/ 56 min/max:  20/ 71
-FB_Li         q25/50/75:  15/ 18/ 26 min/max:   7/ 49
+FB_Pi         q25/50/75:  14/ 21/ 51 min/max:   0/ 84
+FB_Vi         q25/50/75:  83/103/108 min/max:  48/121
+FB_Mi         q25/50/75:  31/ 41/ 56 min/max:  20/ 71
+FB_Li         q25/50/75:  14/ 17/ 26 min/max:   7/ 49
 FB_AVGi       q25/50/75: 114/117/122 min/max: 108/128
-FB_CLi        q25/50/75: 232/246/291 min/max: 161/365
+FB_CLi        q25/50/75: 233/247/306 min/max: 161/371
 FB_RHRi       q25/50/75:  49/ 50/ 52 min/max:  48/ 53
 FB_HRVi       q25/50/75:  21/ 22/ 22 min/max:  18/ 26
 FB_Ri         q25/50/75:  57/ 62/ 67 min/max:  15/ 89
-FB_HRV_NEXTi  q25/50/75:  19/ 21/ 21 min/max:  18/ 25
+FB_HRV_NEXTi  q25/50/75:  20/ 21/ 22 min/max:  18/ 25
  
 Totals for 2025:
 totals_report()
@@ -4421,11 +4429,6 @@ FB_HRV_NEXTi  q25/50/75:  22/ 22/ 22 min/max:  22/ 22
 begin event_report()
 Last 365 Days Walk by Date, None threshold 0
       Date  Time_Tot_Min  Miles  Mph Grade Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                         Descr
-2022/11/09         34.12   2.95  5.2   0.0                                                                                                          trail winds
-2022/11/12         34.17   2.95  5.2   0.0                                                                                                          trail winds
-2022/11/13         34.00   2.95  5.2   0.0                                                                                                          trail winds
-2022/11/14         34.22   2.95  5.2   0.0                                                                                                          trail winds
-2022/11/15         34.52   2.95  5.1   0.0                                                                                                          trail winds
 2022/11/16         33.97   2.95  5.2   0.0                                                                                                          trail winds
 2022/11/18         34.17   2.95  5.2   0.0                                                                                                          trail winds
 2022/11/20         30.25   2.11  4.2   1.9  220                                                                                                   htc clubhouse
@@ -4837,13 +4840,15 @@ Last 365 Days Walk by Date, None threshold 0
 2026/10/24         37.58   2.63  4.2   1.7  279     51w    10    16    11     1     122     60      52      26    82           20   htc clubhouse-uinta-148thpl
 2026/10/26         50.42   3.16  3.8   1.6  354     23w     3    14    33     1     112     55      55      17    15           20 breckenridge kingdom park-cmc
 2026/11/02         38.67   2.63  4.1   1.7  281      48     1    20    15     3     109     36      52      25    65           28   htc clubhouse-uinta-148thpl
+2026/11/06         38.08   2.62  4.1   1.7  280      35     0    28    10     0     113     40      52      26    75           23   htc clubhouse-uinta-148thpl
+2026/11/13         37.77   2.63  4.2   1.7  279      53     0    35     3     0     116     44      51      22    57           26   htc clubhouse-uinta-148thpl
 
       Date  Time_Tot_Min  Miles  Mph Grade Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                       Descr
-2026/11/06         38.08   2.62  4.1   1.7  280      35     0    28    10     0     113     40      52      26    75           23 htc clubhouse-uinta-148thpl
+2026/11/14         38.25   2.63  4.1   1.7  280      42     0    19    18     2     109     36      51      26    77              htc clubhouse-uinta-148thpl
 totals_report()
-sum miles: 1034.61
-count events: 417
-Grade         q25/50/75: 1.6/1.7/2.0 min/max: 0.0/8.2
+sum miles: 1025.12
+count events: 414
+Grade         q25/50/75: 1.7/1.7/2.0 min/max: 0.0/8.2
 Mph           q25/50/75: 4.1/4.2/4.3 min/max: 2.0/5.3
 Time_Tot_Min  q25/50/75:  33/ 36/ 38 min/max:   4/ 50
 FB_Pi         q25/50/75:   0/  2/ 12 min/max:   0/ 37
@@ -4851,7 +4856,7 @@ FB_Vi         q25/50/75:  14/ 22/ 31 min/max:   0/ 38
 FB_Mi         q25/50/75:   2/  3/  7 min/max:   0/ 33
 FB_Li         q25/50/75:   0/  1/  1 min/max:   0/ 36
 FB_AVGi       q25/50/75: 116/122/128 min/max:  73/172
-FB_CLi        q25/50/75:  41/ 51/ 65 min/max:   0/164
+FB_CLi        q25/50/75:  40/ 51/ 65 min/max:   0/164
 FB_RHRi       q25/50/75:  50/ 53/ 55 min/max:  47/ 58
 FB_HRVi       q25/50/75:  19/ 22/ 24 min/max:  16/ 33
 FB_Ri         q25/50/75:  51/ 57/ 69 min/max:  12/100
@@ -5353,23 +5358,25 @@ FB_HRV_NEXTi  q25/50/75: nan/nan/nan min/max: nan/nan
 2026/10/23         38.25   2.65  4.2   281  63wwww     3    33     3     2     117     48      51      26    83           26 htc clubhouse-uinta-148thpl
 2026/10/24         37.58   2.63  4.2   279     51w    10    16    11     1     122     60      52      26    82           20 htc clubhouse-uinta-148thpl
 2026/11/02         38.67   2.63  4.1   281      48     1    20    15     3     109     36      52      25    65           28 htc clubhouse-uinta-148thpl
+2026/11/06         38.08   2.62  4.1   280      35     0    28    10     0     113     40      52      26    75           23 htc clubhouse-uinta-148thpl
+2026/11/13         37.77   2.63  4.2   279      53     0    35     3     0     116     44      51      22    57           26 htc clubhouse-uinta-148thpl
 
       Date  Time_Tot_Min  Miles  Mph  Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi                       Descr
-2026/11/06         38.08   2.62  4.1   280      35     0    28    10     0     113     40      52      26    75           23 htc clubhouse-uinta-148thpl
+2026/11/14         38.25   2.63  4.1   280      42     0    19    18     2     109     36      51      26    77              htc clubhouse-uinta-148thpl
 totals_report()
-sum miles: 446.72
-count events: 170
+sum miles: 451.98
+count events: 172
 Mph           q25/50/75: 4.1/4.2/4.3 min/max: 3.8/4.4
 Time_Tot_Min  q25/50/75:  37/ 38/ 38 min/max:  35/ 42
-FB_Pi         q25/50/75:   0/  3/ 12 min/max:   0/ 31
+FB_Pi         q25/50/75:   0/  3/ 11 min/max:   0/ 31
 FB_Vi         q25/50/75:  20/ 27/ 32 min/max:   0/ 38
 FB_Mi         q25/50/75:   2/  3/  7 min/max:   0/ 29
 FB_Li         q25/50/75:   0/  1/  1 min/max:   0/ 36
-FB_AVGi       q25/50/75: 118/123/128 min/max:  73/152
-FB_CLi        q25/50/75:  47/ 57/ 66 min/max:   0/124
+FB_AVGi       q25/50/75: 117/123/128 min/max:  73/152
+FB_CLi        q25/50/75:  46/ 56/ 66 min/max:   0/124
 FB_RHRi       q25/50/75:  50/ 52/ 54 min/max:  47/ 58
 FB_HRVi       q25/50/75:  20/ 22/ 24 min/max:  16/ 33
-FB_Ri         q25/50/75:  52/ 58/ 68 min/max:  15/100
+FB_Ri         q25/50/75:  52/ 58/ 69 min/max:  15/100
 FB_HRV_NEXTi  q25/50/75:  20/ 22/ 24 min/max:  15/ 33
  
       Date  Time_Tot_Min  Miles  Mph  Cali Weather  FB_Pi  FB_Vi  FB_Mi  FB_Li  FB_AVGi  FB_CLi  FB_RHRi  FB_HRVi  FB_Ri  FB_HRV_NEXTi              Descr
@@ -5592,11 +5599,6 @@ FB_Ri         q25/50/75: nan/nan/nan min/max: nan/nan
 FB_HRV_NEXTi  q25/50/75: nan/nan/nan min/max: nan/nan
  
       Date  Time_Tot_Min  Miles  Mph Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi       Descr
-2022/11/09         34.12   2.95  5.2                                                                                        trail winds
-2022/11/12         34.17   2.95  5.2                                                                                        trail winds
-2022/11/13         34.00   2.95  5.2                                                                                        trail winds
-2022/11/14         34.22   2.95  5.2                                                                                        trail winds
-2022/11/15         34.52   2.95  5.1                                                                                        trail winds
 2022/11/16         33.97   2.95  5.2                                                                                        trail winds
 2022/11/18         34.17   2.95  5.2                                                                                        trail winds
 2022/11/21         34.00   2.95  5.2                                                                                        trail winds
@@ -5671,10 +5673,10 @@ FB_HRV_NEXTi  q25/50/75: nan/nan/nan min/max: nan/nan
       Date  Time_Tot_Min  Miles  Mph Cali Weather FB_Pi FB_Vi FB_Mi FB_Li FB_AVGi FB_CLi FB_RHRi FB_HRVi FB_Ri FB_HRV_NEXTi       Descr
 2026/07/22          36.2   2.95  4.9  383            34     2     1     0     171    149      51      17    43           22 trail winds
 totals_report()
-sum miles: 225.21
-count events: 76
+sum miles: 210.46
+count events: 71
 Mph           q25/50/75: 5.1/5.1/5.2 min/max: 4.5/5.3
-Time_Tot_Min  q25/50/75:  34/ 34/ 35 min/max:  33/ 42
+Time_Tot_Min  q25/50/75:  34/ 35/ 35 min/max:  33/ 42
 FB_Pi         q25/50/75:  33/ 33/ 34 min/max:  26/ 37
 FB_Vi         q25/50/75:   2/  2/  3 min/max:   2/ 10
 FB_Mi         q25/50/75:   1/  1/  1 min/max:   1/  1
@@ -5730,6 +5732,273 @@ FB_HRV_NEXTi  q25/50/75:  24/ 24/ 25 min/max:  24/ 25
  
 calling descr_report(df)
 descr_report()
+
+Year: 2017
+                                                 Descr mean_miles mean_elev total_miles total_count
+0   to mvhs fields                                            2.2       171       121.8          55
+1   sr                                                        3.0                 141.1          47
+2   marcy gulch tr                                            2.3       137        95.1          42
+3   bike platte                                              15.6       249       297.1          19
+4   wr                                                        2.9                  53.0          18
+5   bike flyin' b/platte                                     17.8       370       249.3          14
+6   bike cherry creek                                        21.1       331       189.8           9
+7   bike redstone to platte river                            21.4       527       128.5           6
+8   er                                                        3.0                  15.2           5
+9   bike platte-chatfield                                    18.6       341        74.3           4
+10  bradenton beach                                           1.3         0         5.2           4
+11  bike castle rock                                         14.3       459        57.3           4
+12  bike flyin' b/chatfield                                  17.5       605        52.4           3
+13  bike highline                                            15.4       338        46.4           3
+14  bike cherry creek-sulpher gulch                          18.2       430        36.4           2
+15  bike redstone-platte-lee-highline                        15.7       492        31.4           2
+16  bike platte-bear creek                                   20.2       392        40.4           2
+17  bike bear creek                                          14.8       200        14.8           1
+18  bike bradenton beach                                     12.0        36        12.0           1
+19  bike breck-frisco rt                                     15.4       725        15.4           1
+20  bike glenwood canyon                                     21.8                  21.8           1
+21  bike frisco-dillon res                                   13.3       561        13.3           1
+22  bike c470-e470                                           33.1      1765        33.1           1
+23  bike castle rock 3/3                                     15.6       716        15.6           1
+24  bike cherry creek e470                                   15.5       688        15.5           1
+25  bike denver century                                      24.0       574        24.0           1
+26  bike flyin' b/c470                                       14.1       616        14.1           1
+27  bike platte new bike!                                    18.5       307        18.5           1
+28  e-w trail                                                 2.1                   2.1           1
+29  bike platte-cherry creek                                 15.5       223        15.5           1
+30  bike vail pass-breck                                     21.8       777        21.8           1
+31  home to east-west trail                                   1.7       196         1.7           1
+32  to mvhs fields w katie                                    2.2       177         2.2           1
+33  to windy point                                            2.2        72         2.2           1
+34  trail behind firelight                                    1.4       141         1.4           1
+
+Year: 2018
+                                                 Descr mean_miles mean_elev total_miles total_count
+0   sr                                                        3.0                 201.5          67
+1   to mvhs fields                                            2.2       173       101.6          46
+2   marcy gulch tr                                            2.2       140        65.1          29
+3   bike flyin' b/platte                                     17.7       436       319.2          18
+4   wr                                                        3.0                  47.9          16
+5   bike cottonwood-sulphur gulch                            14.7       440       161.9          11
+6   bike platte                                              15.8       371       157.5          10
+7   bike flyin' b/chat/platte                                21.7       629       130.0           6
+8   er                                                        3.0                  15.2           5
+9   bike cherry creek 24hr                                   24.8       643       124.2           5
+10  bike univ-sulphur gulch                                  32.6      1374       130.3           4
+11  bike c470                                                15.9       834        47.7           3
+12  nr                                                        3.0                   9.0           3
+13  bike cherry creek                                        24.3       615        72.9           3
+14  bike castle rock 3/3                                     15.0       688        29.9           2
+15  breck blue river walk                                     2.1        90         4.2           2
+16  bike platte-bear creek                                   27.6       647        55.2           2
+17  bike platte-confluence-fox hollow                        47.0      1018        94.1           2
+18  to mvhs fields (short)                                    1.9       150         3.8           2
+19  bike flynb-platte-bear creek                             25.9       666        51.8           2
+20  bike erock                                               39.0      2432        39.0           1
+21  bike dry creek-bear creek                                28.3       817        28.3           1
+22  bike cottonwood-cherry creek                             19.8       449        19.8           1
+23  bike castle rock 1/3                                     12.4       570        12.4           1
+24  bike aurora resevoir                                     11.4       461        11.4           1
+25  bike c470-platte-confluence                              32.1       683        32.1           1
+26  bike broadway-confluence                                 26.3       639        26.3           1
+27  bike cherry creek/sulpur                                 16.0       380        16.0           1
+28  bike cherry creek e470                                   28.6       726        28.6           1
+29  bike cherry creek kennedy                                30.3       758        30.3           1
+30  bike castle rock 2/3                                     13.0       473        13.0           1
+31  bike flynb-platte-confluence                             34.9       694        34.9           1
+32  bike reynolds-south platte                               18.6       488        18.6           1
+33  bike reynolds-confluence                                 26.6       552        26.6           1
+34  bike reynolds platte bear creek                          21.7       455        21.7           1
+35  bike reynolds platte                                     15.5       349        15.5           1
+36  bike platte amc-downtown                                 24.4       530        24.4           1
+37  bike frisco-breck                                         9.4       681         9.4           1
+38  bike frisco-dillon res                                   16.6       703        16.6           1
+39  bike greeley poudre                                      20.5       315        20.5           1
+40  bike flynb-platte-bear creek-c470                        33.3      1370        33.3           1
+41  breck rec path                                            2.4        95         2.4           1
+42  bike tour de vineyard                                    60.0      2480        60.0           1
+43  bike vail pass-frisco                                    13.3     -1531        13.3           1
+44  breck mountain bike down mtn                              4.4     -1302         4.4           1
+45  san francisco                                             1.2       170         1.2           1
+46  neighborhood walk w leo                                   2.2       150         2.2           1
+47  plum valley park                                          2.5       200         2.5           1
+
+Year: 2019
+                                                 Descr mean_miles mean_elev total_miles total_count
+0   sr                                                        3.0                 177.0          59
+1   marcy gulch tr                                            2.3       141        90.6          40
+2   bike hr loop                                             19.2      1180       365.3          19
+3   to mvhs fields                                            2.2       173        33.0          15
+4   wr                                                        3.0                  35.4          12
+5   bike flyin' b/platte                                     17.8       464       160.6           9
+6   bike preservation-cherry creek                           25.6       704       204.7           8
+7   bike hr nr round trip                                    18.8      1194       131.7           7
+8   bike pine-cherry creek-scott                             23.6       546       141.5           6
+9   bike cc pine-scott                                       18.1       442        72.3           4
+10  er                                                        3.0                  12.1           4
+11  bike flyin' b/c470                                       19.2      1024        57.6           3
+12  bike hr loop middle                                      13.1       887        39.4           3
+13  bike cherry creek pine-scott                             18.6       434        55.8           3
+14  bike flyin' b/chat-bway                                  16.9       763        50.8           3
+15  bike cottonwood-cherry creek                             19.6       488        58.9           3
+16  bike home-470-cc-sulphur-scott                           53.6      2224       107.3           2
+17  bike preservation-e470-cherry creek                      16.5       596        33.0           2
+18  bike 183-home via lodgepole                               9.4       723        18.7           2
+19  bike home-183 via lone tree                              10.5       510        21.0           2
+20  bike home-183 via lodgepole                               9.6       466        19.1           2
+21  bike holly-c470-chatfield                                26.6      1141        53.1           2
+22  bike fly n bee-platte-bear creek                         33.6       790        67.3           2
+23  bike fly n b-cherry creek-confluence-platte-detour       61.8      2206       123.7           2
+24  bike pine-confluence                                     51.8      1470       103.5           2
+25  bike flyin' b/chat/detour/platte                         25.5       900        51.1           2
+26  bike platte-reynolds                                     20.8       388        41.6           2
+27  bike flyin' b/chat-dam                                   20.3       756        40.6           2
+28  bike cherry creek pine-end of trail                      32.0       853        64.1           2
+29  bike cc pine scott arapahoe                              26.4       516        26.4           1
+30  bike castle rock 3/3+                                    17.9       954        17.9           1
+31  bike cc cw3 bayou gulch                                  27.1       838        27.1           1
+32  bike 183-home via lone tree                              10.2       806        10.2           1
+33  bike 183-home via colorado                               11.7       824        11.7           1
+34  bike cherry creek mccabe-hwy 86                          22.2       704        22.2           1
+35  bike cc-sulphur-stroh                                    26.4       757        26.4           1
+36  bike cc-cw3-scott                                        22.2       467        22.2           1
+37  bike fly n bee-chatfield                                 21.1       658        21.1           1
+38  bike cherry creek pine dog pk scott                      19.3       489        19.3           1
+39  bike cherry creek salisbury-end of trail                 23.3       692        23.3           1
+40  bike cottonwood2-cherry creek                            20.3       481        20.3           1
+41  bike fly n bee-sulphur gulch                             44.1      2002        44.1           1
+42  bike home-e-w trail                                      15.7       936        15.7           1
+43  bike flyin' b/chat/platte                                21.6       755        21.6           1
+44  bike flynb-chatfield-platte-confluence                   38.8      1003        38.8           1
+45  bike flynb-platte-confluence                             34.9       694        34.9           1
+46  bike frisco-breck                                        10.3       617        10.3           1
+47  bike frisco-dillon res-keystone                          24.9      1161        24.9           1
+48  bike greeley poudre                                      19.3       319        19.3           1
+49  bike highline santa fe-broadway                          17.7       528        17.7           1
+50  bike cherry creek pine-arapahoe-scott-sulphur            35.7       925        35.7           1
+51  bike erock                                               59.2      3579        59.2           1
+52  bike platte-reynolds-fox hollow                          26.6       650        26.6           1
+53  bike platte confluence                                   22.2       319        22.2           1
+54  bike platte-chatfield                                    18.5       429        18.5           1
+55  bike jamaica-cherry creek-monaco                         45.3      1636        45.3           1
+56  bike jamaica-cherry creek-scott                          28.4       934        28.4           1
+57  bike jamaica-cherry creek                                19.7       758        19.7           1
+58  bike redstone-platte-confluence                          38.0       877        38.0           1
+59  bike preservation-sulphur creek                          12.4       375        12.4           1
+60  bike preservation-scott-sulphur                          31.3       874        31.3           1
+61  bike preservation-scott                                  22.9       532        22.9           1
+62  bike preservation-hess                                   15.0       360        15.0           1
+63  bike reynolds-confluence                                 35.8       804        35.8           1
+64  bike reynolds-fox hollow short                           23.9       536        23.9           1
+65  bike reynolds-confluence-fox hollow                      39.4       924        39.4           1
+66  bike vail pass-copper                                     7.1      -922         7.1           1
+67  bike tour of the moon                                    65.4      3789        65.4           1
+68  bike reynolds/platte                                     15.2       331        15.2           1
+69  bike reynolds-platte-fox hollow                          32.3       837        32.3           1
+70  nr                                                        3.0                   3.0           1
+71  grease monkey-saddle ranch trail                          2.2       137         2.2           1
+72  grease monkey-kistler rt                                  2.1       131         2.1           1
+73  spring gulch trail                                        2.2        88         2.2           1
+
+Year: 2020
+                                                 Descr mean_miles mean_elev total_miles total_count
+0   to mvhs fields                                            2.2       176       135.5          62
+1   marcy gulch tr                                            2.3       140        81.6          36
+2   bike hr loop                                             19.9      1261       678.3          34
+3   bike wildct mtn                                          10.9       637       229.2          21
+4   sr                                                        3.0                  54.0          18
+5   bike cc pine-scott                                       18.6       500       278.8          15
+6   bike cherry creek arap-parker-franktown                  44.7      1375       536.7          12
+7   bike cc pine grove es-scott                              20.1       549       180.8           9
+8   bike reynolds-470-fox hollow                             31.6       685       284.2           9
+9   bike flyin' b/platte                                     17.9       451       160.9           9
+10  wr                                                        3.0                  17.8           6
+11  highlands heritage park 3x                                2.4       124         9.5           4
+12  bike cc pine arap-bayou                                  30.2       722        90.5           3
+13  bike platte reynolds-470-frontier                        16.9       369        50.8           3
+14  bike fly n bee-arapahoe                                  41.1      1497        82.2           2
+15  bike cc pine dog-bayou gulch                             20.4       536        40.8           2
+16  bike pine grove es-franktown                             30.2       833        60.3           2
+17  to mvhs fields (short)                                    1.9       160         3.7           2
+18  bike fly n b-cherry creek-confluence-platte              57.2      1844       114.4           2
+19  bike cc arapahoe-scott                                   27.5       780        27.5           1
+20  bike cchs-dcpa                                           26.9       844        26.9           1
+21  bike cc pine-franktown                                   27.4       883        27.4           1
+22  bike cherry creek pine-franktown-arapahoe                39.0      1081        39.0           1
+23  bike cottonwood-scott                                    19.5       473        19.5           1
+24  bike hr nr round trip                                    18.8      1216        18.8           1
+25  bike greeley poudre                                      20.2       339        20.2           1
+26  bike frisco-breck                                         9.4       632         9.4           1
+27  bike frisco-dillon res-keystone                          26.2      1174        26.2           1
+28  bike fly n bee-chatfield                                 20.7       665        20.7           1
+29  bike cherry creek pine-walker                            29.3       868        29.3           1
+30  bike cottonwood2-scott-sulphur                           30.0       865        30.0           1
+31  bike fly n bee                                           35.0       700        35.0           1
+32  bike cherry creek pine-scott                             18.5       480        18.5           1
+33  bike reynolds-fox hollow                                 26.9       690        26.9           1
+34  bike vail pass-frisco                                    13.4     -1502        13.4           1
+35  bike preservation-scott                                  22.5       554        22.5           1
+36  bike platte-bear creek                                   17.0       369        17.0           1
+37  bike preservation-franktown                              32.3       793        32.3           1
+38  bike reynolds-470-confluence                             31.8       613        31.8           1
+39  grease monkey area                                        1.6       104         1.6           1
+
+Year: 2021
+                                                 Descr mean_miles mean_elev total_miles total_count
+0   to mvhs fields                                            2.2       172       184.2          84
+1   bike hr loop                                             20.0      1233       821.0          41
+2   marcy gulch tr                                            2.3       143        67.9          30
+3   bike cc pine grove es-scott                              20.2       517       323.9          16
+4   bike fly n bee-chatfield-titan                           22.9       792       252.0          11
+5   bike flyin' b/frontier                                   21.4       500       107.2           5
+6   bike cc kenmore-state park                               20.8       553       104.0           5
+7   bike cc pine arap-bayou                                  30.6       783       122.4           4
+8   bike cc pine dog-bayou gulch                             20.6       512        82.5           4
+9   bike cherry creek arap-parker-franktown                  43.5      1322       130.6           3
+10  bike wildct mtn                                          11.1       644        33.3           3
+11  bike kenmore-scott rd+                                   20.2       526        60.7           3
+12  bike cc pine grove es arap-scott                         31.0       788        93.0           3
+13  bike reynolds-fox hollow                                 26.7       673        80.1           3
+14  bike fly n b-cherry creek-confluence-platte              54.4      1735       108.7           2
+15  to redtail                                                2.1       167         4.1           2
+16  bike kenmore-franktown                                   29.7       786        59.4           2
+17  bike chatfield-platte/b'way                              36.7       977        73.4           2
+18  bike breck-copper mtn                                    31.4      1336        62.9           2
+19  bike vail pass-breck                                     22.4       662        44.7           2
+20  bike cc pine es-pinery                                   18.2       462        18.2           1
+21  bike c470 yosemite-santa fe                              18.5       940        18.5           1
+22  bike cc lincoln-mm35.5                                   20.5       518        20.5           1
+23  bike flyin' b/platte                                     17.8       476        17.8           1
+24  bike cherry creek 24hr-confluence                        43.1      1461        43.1           1
+25  bike cherry creek parker rec center                      15.1       336        15.1           1
+26  bike cherry creek salisbury-pinery                        9.1       277         9.1           1
+27  bike cc pine grove es-state park                         20.9       535        20.9           1
+28  bike cc pine grove es-sulphur-franktown                  35.8      1288        35.8           1
+29  bike cc stroh-walker                                     15.6       501        15.6           1
+30  bike chatfield-platte                                    37.9      1132        37.9           1
+31  bike cc pine grove es-castle oaks                        26.1       600        26.1           1
+32  bike home-confluence                                     49.1      1572        49.1           1
+33  bike hr loop-wrecked                                      3.8        85         3.8           1
+34  bike flynb-platte-confluence                             34.4       831        34.4           1
+35  bike highline-milliken-quincy                            22.3       421        22.3           1
+36  bike highline-orchard-i25                                17.5       388        17.5           1
+37  bike frisco-dillon res-keystone                          23.9      1024        23.9           1
+38  bike frisco-dillon res                                   12.4       405        12.4           1
+39  bike platte reynolds-470-frontier                        18.8       309        18.8           1
+40  bike platte reynolds-470                                 15.2       280        15.2           1
+41  bike piney creek cherry creek loop                       14.7       511        14.7           1
+42  bike pine grove es-franktown                             29.8       881        29.8           1
+43  bike lionshead pkwy loop                                  5.9       291         5.9           1
+44  bike kenmore-franktown-prairie walk                      32.7       860        32.7           1
+45  bike preservation-scott                                  22.6       553        22.6           1
+46  bike redstone-platte-lee-highline                        10.0       320        10.0           1
+47  bike tour of the moon 41                                 42.0      2958        42.0           1
+48  bike reynolds-confluence detour                          24.8       546        24.8           1
+49  bike reynolds-470-florida                                20.7       370        20.7           1
+50  bike reynolds-470-fox hollow                             31.9       698        31.9           1
+51  breck blue river walk                                     2.0                   2.0           1
+52  bike willow creek lone tree-orchard                      14.5       720        14.5           1
+53  to mvhs fields short                                      1.9       154         1.9           1
+54  walk around banfield                                      1.8       118         1.8           1
 
 Year: 2022
                                                  Descr mean_miles mean_elev total_miles total_count
@@ -5875,10 +6144,10 @@ Year: 2025
 
 Year: 2026
                                                  Descr mean_miles mean_elev total_miles total_count
-0   htc clubhouse-uinta-148thpl                               2.6       118       171.0          65
-1   bike htc alt3                                            23.2       997       880.0          38
+0   htc clubhouse-uinta-148thpl                               2.6       118       176.2          67
+1   bike htc alt3                                            23.2       996       926.3          40
 2   bike kr-veterans park-104-124                            24.9       524       771.1          31
-3   bike kr-vet-124-104-vet                                  40.2       806       723.4          18
+3   bike kr-vet-124-104-vet                                  40.2       804       764.1          19
 4   bike htc rehab                                           17.2       711       172.4          10
 5   bike htc havana 2x                                       43.8      1888       394.5           9
 6   trail winds                                               3.0         0        15.2           5
@@ -5923,8 +6192,8 @@ year mo      Min   Mean Median    Max
 2026  8      166  167.3    167    168 
 2026  9      167  168.3    168    170 
 2026 10      168  168.9    169    170 
-2026 11      169  169.2    169    170 
-2026         160  166.3    167    170 
+2026 11      169  169.3    169    170 
+2026         160  166.4    167    170 
 
 Weight By First, Last Date
 154 ('2025/07/27', '2025/08/17')
@@ -5942,8 +6211,8 @@ Weight By First, Last Date
 166 ('2024/04/03', '2026/08/11')
 167 ('2024/03/28', '2026/09/29')
 168 ('2009/10/17', '2026/10/30')
-169 ('2009/09/17', '2026/11/06')
-170 ('2009/09/11', '2026/11/07')
+169 ('2009/09/17', '2026/11/13')
+170 ('2009/09/11', '2026/11/14')
 171 ('2009/08/22', '2024/03/03')
 172 ('2009/08/16', '2010/03/12')
 173 ('2009/08/14', '2024/02/11')
@@ -6015,18 +6284,18 @@ calling year_to_date_report(df)
 ============================
 Year to Date Comparison
 year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
-2015       111.9    646    10       0    10.5    14.5        0      0     0         0       0   550.5   6891   208       0     4.8     5.4        0 |  662.3   218   7538  183
-2016       403.4   1841    30     246    12.9    16.2        0      0     0         0       8   475.5   5709   177       0     5.0     5.5        0 |  878.9   207   7550  183
-2017      1388.4   5716    77   30634    14.8    17.1        0      0     0         0       0   370.3   4793   147    6686     4.7     5.4        0 | 1758.7   224  10509  183
-2018      1735.4   6872    81   48568    15.3    18.1    11562      0     0         0       0   383.2   4842   148   12140     4.7     5.4        0 | 2118.7   229  11714  184
-2019      2805.1  12033   120  105593    14.1    17.2    82512      0     0         0       0   294.7   3630   111    7399     4.9     5.5     8684 | 3099.8   231  15663  183
-2020      2912.7  12487   127  108713    14.0    16.8   116270      0     0         0       0   253.8   3310   106   13141     4.6     5.4    30195 | 3166.4   233  15796  184
-2021      3014.1  12982   131  115356    14.0    16.5   120393      0     0         0       0   207.7   2850    94   15170     4.4     4.7    34809 | 3221.7   225  15832  184
-2022      2901.0  12057   119   84316    14.4    16.3   116962      0     0         0       0   245.4   3280   104    8430     4.5     5.3    17329 | 3146.4   223  15337  182
-2023      3466.5  14297   139   95519    14.5    16.4   139739      0     0         0       0   195.4   2669    86    6795     4.3     5.3    25223 | 3661.9   225  16966  185
-2024      3956.7  15674   133  131924    15.3    17.0   162356      0     0         0       0   237.1   3293    91    8913     4.3     5.1    27016 | 4193.8   224  18967  163
+2015       127.4    730    11       0    10.6    14.5        0      0     0         0       0   561.6   7022   212       0     4.8     5.4        0 |  689.1   223   7752  183
+2016       403.4   1841    30     246    12.9    16.2        0      0     0         0       8   480.8   5773   179       0     5.0     5.5        0 |  884.2   209   7614  183
+2017      1388.4   5716    77   30634    14.8    17.1        0      0     0         0       0   375.0   4873   150    7045     4.6     5.4        0 | 1763.4   227  10589  183
+2018      1774.8   7030    83   49495    15.3    18.1    11562      0     0         0       0   389.2   4909   150   12140     4.7     5.4        0 | 2164.1   233  11939  184
+2019      2874.5  12317   123  108029    14.1    17.2    85328      0     0         0       0   299.2   3693   113    7681     4.8     5.5     9436 | 3173.7   236  16010  183
+2020      2945.9  12626   129  109682    14.0    16.8   117605      0     0         0       0   259.8   3392   109   13569     4.6     5.4    31214 | 3205.6   238  16018  184
+2021      3058.3  13158   133  116661    14.0    16.5   122201      0     0         0       0   214.3   2943    97   15665     4.4     4.7    35934 | 3272.6   230  16101  184
+2022      2921.6  12142   120   85189    14.4    16.3   117789      0     0         0       0   257.2   3416   108    8430     4.5     5.3    17329 | 3178.8   228  15558  182
+2023      3490.9  14396   140   96116    14.5    16.4   140728      0     0         0       0   204.2   2795    90    7267     4.3     5.3    26152 | 3695.1   230  17191  185
+2024      4002.5  15856   135  133911    15.3    17.0   164195      0     0         0       0   245.0   3410    94    9256     4.3     5.1    27855 | 4247.4   229  19266  163
 2025      2881.2  11395    98  105032    15.2    16.4   106393      0     0         0      74   210.8   2984    81    8454     4.2     5.1    23474 | 3092.0   179  14379  161
-2026      3378.2  13559   119  104861    14.9    16.7   124049    734    19      6973       0   213.1   3090    84    8993     4.1     5.1    23012 | 3591.3   222  17383  167
+2026      3465.1  13904   122  107603    14.9    16.7   127249    734    19      6973       0   218.4   3166    86    9229     4.1     5.1    23571 | 3683.5   227  17804  167
 end of Year to Date Comparison
 ============================
 
@@ -6045,8 +6314,8 @@ Year Month Grid Report
 8   2023     4-   90    10-  219     3-   70     6-  136    19-  484    20-  503    22-  606    20-  544    16-  407    14-  311     9-  196     9-  217   152- 3782
 9   2024     8-  192     7-  162    11-  283    11-  336    11-  283    17-  525    18-  823    17-  519    16-  420    14-  344    11-  279    12-  310   153- 4475
 10  2025     4-   97     9-  218    13-  347    12-  326    14-  427    10-  296    11-  308    17-  627     8-  235                                        98- 2881
-11  2026                 4-   54    13-  304    11-  278    13-  340    16-  518    15-  463    16-  528    14-  401    14-  419     3-   73               119- 3378
-12   All    57- 1227    60- 1281    91- 2081   102- 2625   120- 3044   135- 3366   152- 4049   167- 4352   145- 3558   131- 2872    72- 1545    56- 1274  1288-31275
+11  2026                 4-   54    13-  304    11-  278    13-  340    16-  518    15-  463    16-  528    14-  401    14-  419     6-  160               122- 3465
+12   All    57- 1227    60- 1281    91- 2081   102- 2625   120- 3044   135- 3366   152- 4049   167- 4352   145- 3558   131- 2872    75- 1632    56- 1274  1291-31362
  
 calling year_month_report(df)
 Standard Report
@@ -6075,11 +6344,81 @@ year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     
 2026  8    528.2   2141    16   14489    14.6    16.6    19376      0     0         0       0    10.5    150     4     472     4.2     4.2     1118 |  538.7    20   2292  167
 2026  9    400.7   1576    14   12167    15.2    16.7    14807      0     0         0       0    18.1    258     7     744     4.2     4.3     1908 |  418.8    21   1835  168
 2026 10    418.8   1665    14   11946    15.1    15.9    15416      0     0         0       0    16.4    242     6     725     4.1     4.2     1758 |  435.2    20   1907  169
-2026 11     72.8    283     3    2059    15.5    15.6     2701      0     0         0       0     5.2     77     2     236     4.1     4.1      561 |   78.0     5    359  169
-2026      3378.2  13559   119  104861    14.9    16.7   124049    734    19      6973       0   213.1   3090    84    8993     4.1     5.1    23012 | 3591.3   222  17383  167
+2026 11    159.8    628     6    4801    15.3    15.6     5901      0     0         0       0    10.5    153     4     472     4.1     4.2     1120 |  170.3    10    780  169
+2026      3465.1  13904   122  107603    14.9    16.7   127249    734    19      6973       0   218.4   3166    86    9229     4.1     5.1    23571 | 3683.5   227  17804  167
  
 ============================
 Years to Report Summary
+year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
+2016  1      0.0      0     0       0     nan     nan        0      0     0         0       0    58.5    685    21       0     5.1     5.5        0 |   58.5    21    685  183
+2016  2      0.0      0     0       0     nan     nan        0      0     0         0       0    52.4    629    19       0     5.0     5.4        0 |   52.4    19    629  183
+2016  3      4.1     25     1       0     9.9     9.9        0      0     0         0       5    47.3    557    17       0     5.1     5.4        0 |   51.4    18    582  183
+2016  4     11.1     65     2       0    10.2    10.2        0      0     0         0       3    41.3    491    15       0     5.0     5.4        0 |   52.4    17    556  183
+2016  5     11.8     61     2       0    11.4    12.6        0      0     0         0       0    46.0    573    18       0     4.8     5.4        0 |   57.8    20    634  183
+2016  6     10.5     50     1       0    12.6    12.6        0      0     0         0       0    54.1    640    20       0     5.1     5.4        0 |   64.5    21    690  183
+2016  7     51.0    238     4       0    12.8    13.5        0      0     0         0       0    42.3    509    16       0     5.0     5.4        0 |   93.2    20    747  183
+2016  8     26.6    123     2       0    12.9    13.2        0      0     0         0       0    51.8    636    20       0     4.9     5.4        0 |   78.4    22    759  183
+2016  9     64.6    333     5       0    11.6    13.4        0      0     0         0       0    42.8    514    16       0     5.0     5.4        0 |  107.5    21    847  183
+2016 10    191.8    817    11       0    14.2    15.7        0      0     0         0       0    31.6    380    12       0     5.0     5.4        0 |  223.3    23   1197  184
+2016 11     31.9    129     2     246    14.9    16.2        0      0     0         0       0    45.9    577    18       0     4.8     5.4        0 |   77.8    20    706  182
+2016 12      0.0      0     0       0     nan     nan        0      0     0         0       0    62.3    729    22       0     5.1     5.4        0 |   62.3    22    729  182
+ 
+year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
+2017  1      0.0      0     0       0     nan     nan        0      0     0         0       0    57.9    700    22       0     4.9     5.4        0 |   57.9    22    700  181
+2017  2     55.2    241     4     699    13.4    14.7        0      0     0         0       0    45.7    565    18       0     4.8     5.4        0 |  100.9    22    806  182
+2017  3    138.2    608     8    2660    13.8    15.2        0      0     0         0       0    33.4    411    13       0     4.9     5.4        0 |  171.6    21   1020  183
+2017  4    161.4    735     9    3949    13.3    16.2        0      0     0         0       0    33.8    415    13       0     4.9     5.4        0 |  195.1    22   1150  183
+2017  5    169.0    798     8    4980    13.3    15.3        0      0     0         0       0    19.2    259     8     170     4.5     5.4        0 |  188.3    16   1056  182
+2017  6    212.0    838    11    5427    15.2    16.5        0      0     0         0       0    19.4    284     8    1011     4.2     5.3        0 |  231.4    19   1122  180
+2017  7    162.3    612     9    3112    15.9    17.1        0      0     0         0       0    40.8    517    16    1443     4.7     5.4        0 |  203.1    25   1129  182
+2017  8    175.8    655    10    4137    16.1    16.8        0      0     0         0       0    41.0    511    16    1414     4.8     5.4        0 |  216.8    26   1166  184
+2017  9    139.6    566     8    1634    15.0    16.4        0      0     0         0       0    27.8    481    13    1006     3.7     5.4        0 |  167.3    21   1047  184
+2017 10    159.0    604     9    3642    15.8    16.5        0      0     0         0       0    38.7    484    15    1256     4.8     5.4        0 |  197.7    24   1088  184
+2017 11     35.5    137     3     819    15.5    16.1        0      0     0         0       0    37.6    541    17    2116     4.1     5.4        0 |   73.1    20    677  184
+2017 12     30.7    114     2     582    16.1    16.5        0      0     0         0       0    45.8    574    17    1103     4.8     5.4        0 |   76.5    19    688  184
+ 
+year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
+2018  1    108.5    404     7    2638    16.1    17.1        0      0     0         0       0    38.4    497    15    1276     4.6     5.3        0 |  146.9    22    901  184
+2018  2     11.5     55     1     725    12.5    12.5        0      0     0         0       0    54.4    669    20    1179     4.9     5.3        0 |   65.9    21    724  185
+2018  3    109.0    421     6    2639    15.5    16.3        0      0     0         0       0    40.0    525    16    1577     4.6     5.4        0 |  149.1    22    946  184
+2018  4    125.0    497     5    3477    15.0    16.3        0      0     0         0       0    49.4    591    18     904     5.0     5.4        0 |  174.4    23   1088  185
+2018  5    139.4    580     7    5247    14.7    16.0        0      0     0         0       0    35.0    467    14    1256     4.5     5.4        0 |  174.4    21   1048  183
+2018  6    188.8    789    10    3477    14.2    18.1        0      0     0         0       0    36.5    453    14     986     4.8     5.4        0 |  225.4    24   1242  183
+2018  7    175.6    707     8    5179    15.0    16.9        0      0     0         0       0    41.2    516    16    1449     4.8     5.4        0 |  216.8    24   1222  183
+2018  8    314.6   1209    14    8641    15.7    17.1    11562      0     0         0       0    19.8    271     9    1251     4.4     5.4        0 |  334.4    23   1480  184
+2018  9    337.7   1363    12   10350    15.2    16.4        0      0     0         0       0    19.3    255     8     974     4.6     5.4        0 |  357.0    20   1617  183
+2018 10    225.3    847    11    6195    16.0    17.1        0      0     0         0       0    32.1    387    12     769     5.0     5.4        0 |  257.4    23   1234  184
+2018 11     71.9    281     4    1851    15.4    15.9        0      0     0         0       0    51.4    610    18     865     5.0     5.5        0 |  123.2    22    891  185
+2018 12    123.8    451     7    3028    16.5    17.4      762      0     0         0       0    39.1    457    14     614     5.1     5.5        0 |  162.9    21    909  183
+ 
+year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
+2019  1    156.9    645     8    4017    14.6    16.4        0      0     0         0       0    38.6    490    15    1288     4.7     5.5        0 |  195.5    23   1135  182
+2019  2    173.1    687     8    5182    15.2    16.3        0      0     0         0       0    36.6    449    14    1041     4.9     5.4        0 |  209.7    22   1136  183
+2019  3    220.3    894    10    7336    14.7    16.0        0      0     0         0       0    35.9    423    13     596     5.1     5.5        0 |  256.2    23   1317  183
+2019  4    333.5   1363    11   10238    14.7    15.6     6495      0     0         0       0    32.0    398    12     737     4.8     5.2        0 |  365.4    23   1761  183
+2019  5    311.9   1353    10    9662    14.3    17.2    12399      0     0         0       0    33.7    406    12     423     5.0     5.3     1153 |  345.6    22   1759  183
+2019  6    360.6   1554    16   12711    14.0    16.3    14372      0     0         0       0    15.8    192     6     423     4.9     5.3     1132 |  376.4    22   1746  182
+2019  7    340.2   1517    15   15837    13.5    16.6    13480      0     0         0       0    20.2    255     8     648     4.7     5.3     1486 |  360.4    23   1771  183
+2019  8    349.9   1547    15   16248    13.8    17.0    13821      0     0         0       0    18.1    224     7     564     4.8     5.3     1134 |  368.0    22   1771  183
+2019  9    319.0   1423    13   15049    13.6    15.7    12575      0     0         0       0    22.5    292     9     942     4.6     5.2     1896 |  341.5    22   1715  183
+2019 10    201.6    874    12    7638    13.9    16.3     7886      0     0         0       0    33.8    401    12     423     5.0     5.3     1128 |  235.4    24   1276  184
+2019 11    227.4    954    10    7958    14.3    16.5     9151      0     0         0       0    28.6    360    11     878     4.8     5.3     2259 |  256.0    21   1314  184
+2019 12    158.0    652     7    5348    14.5    16.0     6373      0     0         0       0    41.8    501    15     628     5.0     5.3     1510 |  199.8    22   1153  184
+ 
+year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
+2020  1    173.6    723     9    5278    14.6    16.3     6996      0     0         0       0    38.2    461    14     737     5.0     5.4     1904 |  211.8    23   1184  184
+2020  2    122.0    514     5    3005    14.3    15.4     4904      0     0         0       0    43.4    500    15     282     5.2     5.3      746 |  165.4    20   1014  181
+2020  3    180.9    754     9    6546    14.6    16.2     7294      0     0         0       0    34.1    478    15    2148     4.3     5.3     4879 |  215.0    24   1232  183
+2020  4    298.3   1298    10   10995    13.7    15.9    11793      0     0         0       0    26.6    375    12    2117     4.3     4.7     4468 |  324.9    22   1673  184
+2020  5    322.3   1381    13   11770    14.1    16.3    12855      0     0         0       0    27.0    365    12    1945     4.4     4.9     4084 |  349.2    25   1746  184
+2020  6    307.0   1333    16   12768    13.7    15.6    12222      0     0         0       0    18.0    237     8    1278     4.6     4.7     2971 |  325.0    24   1570  184
+2020  7    401.7   1802    16   16653    13.3    14.2    15784      0     0         0       0    20.1    266     9    1401     4.5     4.6     3341 |  421.8    25   2068  184
+2020  8    352.8   1524    16   11539    13.9    16.8    14088      0     0         0       0    15.4    202     7    1048     4.6     4.7     2580 |  368.2    23   1726  184
+2020  9    344.0   1452    16   14602    14.1    16.0    13818      0     0         0       0    11.2    153     5     760     4.4     4.6     1892 |  355.2    21   1604  185
+2020 10    335.5   1399    14   12278    14.4    15.8    13501      0     0         0       0    17.7    243     8    1281     4.4     4.6     2952 |  353.2    22   1642  185
+2020 11    250.3   1050    11    9644    14.2    15.8    10062      0     0         0       0    24.0    322    11    1702     4.5     4.6     4027 |  274.3    22   1372  186
+2020 12    191.8    772     8    5578    14.8    16.1     7825      0     0         0       0    28.2    400    13    2141     4.2     4.6     4814 |  220.0    21   1173  186
+ 
 year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
 2021  1    200.8    824     8    5269    14.7    15.6     8137      0     0         0       0    33.3    449    15    2481     4.4     4.5     5599 |  234.1    23   1273  185
 2021  2    112.3    476     5    4433    14.2    15.5     4487      0     0         0       0    33.3    442    15    2539     4.5     4.7     5593 |  145.6    20    918  184
@@ -6159,106 +6498,129 @@ year  mo     bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     
 2026  8    528.2   2141    16   14489    14.6    16.6    19376      0     0         0       0    10.5    150     4     472     4.2     4.2     1118 |  538.7    20   2292  167
 2026  9    400.7   1576    14   12167    15.2    16.7    14807      0     0         0       0    18.1    258     7     744     4.2     4.3     1908 |  418.8    21   1835  168
 2026 10    418.8   1665    14   11946    15.1    15.9    15416      0     0         0       0    16.4    242     6     725     4.1     4.2     1758 |  435.2    20   1907  169
-2026 11     72.8    283     3    2059    15.5    15.6     2701      0     0         0       0     5.2     77     2     236     4.1     4.1      561 |   78.0     5    359  169
-2026      3378.2  13559   119  104861    14.9    16.7   124049    734    19      6973       0   213.1   3090    84    8993     4.1     5.1    23012 | 3591.3   222  17383  167
+2026 11    159.8    628     6    4801    15.3    15.6     5901      0     0         0       0    10.5    153     4     472     4.1     4.2     1120 |  170.3    10    780  169
+2026      3465.2  13904   122  107603    14.9    16.7   127249    734    19      6973       0   218.4   3166    86    9229     4.1     5.1    23571 | 3683.5   227  17804  167
  
 Interval 7/30/365 reports
 Interval      bmi    bmin  bct    elev    bmph    bmax      cal   sbmi  sbct     sbcal     gct     wmi   wmin   wct    elev    wmph    wmax      cal |  miles count    min mdwt
-Last   7     95.9    376     4    3058    15.3    15.6     3546      0     0         0       0     5.2     77     2     236     4.1     4.1      561 |  101.2     6    453  169
-Last  30    363.6   1450    13   10866    15.1    15.7    13369      0     0         0       0    19.0    280     7     843     4.1     4.2     2039 |  382.6    20   1731  169
-Last 365   3378.2  13559   119  104861    14.9    16.7   124049    846    25      7774       0   218.4   3204    93    9282     4.0     5.1    23651 | 3596.6   237  17609  166
+Last   7    110.2    435     4    3723    15.2    15.5     4060      0     0         0       0     5.3     76     2     236     4.2     4.2      559 |  115.5     6    511  170
+Last  30    362.7   1445    13   11316    15.2    15.7    13340      0     0         0       0    24.2    356     9    1079     4.1     4.2     2598 |  386.9    22   1801  169
+Last 365   3465.2  13904   122  107603    14.9    16.7   127249    846    25      7774       0   223.7   3280    95    9518     4.0     5.1    24210 | 3688.8   242  18030  167
 
-Expected Workout Days so far this Month: 5
-Expected Gym Days so far this Month: 2
-Expected Workout Days so far this Year: 222
-Expected Gym Days so far this Year: 89
+Expected Workout Days so far this Month: 10
+Expected Gym Days so far this Month: 4
+Expected Workout Days so far this Year: 227
+Expected Gym Days so far this Year: 91
 
 maintenance_report()
-chain2024a lube john specialized
-Date       Days Miles
-current       785  7878
 
-chain2024b lube john specialized
-Date       Days Miles
-2024/11/10     51   553
-2025/01/14     65   563
-2025/03/15     60   520
-2025/04/29     45   523
-2025/05/25     26   332
-2025/07/18     54   596
-2025/07/24      6    73
-current       470  4503
+new chain john roubaix 2019/02/22
+Event                                         Date         Days Miles
+chain replaced                                2020/02/01    357  3059
 
-chain2025 lube john specialized
-Date       Days Miles
-2025/08/31     29   562
-2026/03/31    213   668
-current       219  3095
+new chain john roubaix 2020/02/14
+Event                                         Date         Days Miles
+chain replaced                                2020/07/29    168  1558
 
-chain2026 lube john specialized
-Date       Days Miles
-2026/07/01     25   445
-2026/07/30     29   357
-2026/08/25     26   443
-2026/09/26     32   430
-2026/10/10     14   239
-2026/10/19      9   148
-current        18   163
+new chain john roubaix 2020/07/31
+Event                                         Date         Days Miles
+chain replaced                                2021/02/02    188  1716
 
-clean bike john specialized
-Date       Days Miles
-2025/01/14     71   596
-2025/02/28     45   362
-2025/05/25     86  1036
-2025/07/10     46   438
-2025/08/02     23   395
-2025/08/22     20   339
-2026/05/11    262  1276
-2026/07/30     80  1171
-current        99  1447
+new chain john roubaix 2021/02/04
+Event                                         Date         Days Miles
+chain replaced                                2021/08/23    201  1938
 
-new aaa batteries rear light john specialized
-Date       Days Miles
-2026/09/17    395  3353
-2026/10/28     41   570
-current         8    78
+new chain john roubaix 2021/08/24
+Event                                         Date         Days Miles
+chain replaced                                2022/06/23    312  2299
 
-new brake cables john specialized
-Date       Days Miles
-current       179  2672
+new chain john roubaix 2022/07/02
+Event                                         Date         Days Miles
+chain replaced                                2023/01/16    202  2033
 
-new chain john specialized
-Date       Days Miles
-2024/09/20    232  3408
-2025/08/02    316  3400
-2026/05/11    282  1678
-current       179  2672
+new chain john roubaix 2023/01/20
+Event                                         Date         Days Miles
+chain replaced                                2023/07/17    179  1727
 
-new gear cables john specialized
-Date       Days Miles
-current       179  2672
+new chain john roubaix 2023/07/18
+Event                                         Date         Days Miles
+chain replaced                                2024/01/31    199  2158
 
-new tires john specalized
-Date       Days Miles
-2024/09/20    384  4805
-2026/06/09    627  5513
-current       150  2260
+new chain john roubaix 2024/02/02
+Event                                         Date         Days Miles
+lube                                          2024/09/12    224  3115
+chain replaced                                2024/09/20    232  3254
 
-new tube front john specalized
-Date       Days Miles
-2026/07/15    482  4366
-current       114  1716
+new chain john roubaix 2024/09/21
+Event                                         Date         Days Miles
+lube                                          2024/11/05     51   511
+lube                                          2024/12/29     65   495
+lube                                          2025/03/12     60   460
+lube                                          2025/04/29     45   481
+lube                                          2025/05/24     26   314
+lube                                          2025/07/18     54   561
+lube                                          2025/07/24      6    69
+chain replaced                                2025/08/02    316  3123
 
-new tube rear john specalized
-Date       Days Miles
-current       430  3748
+new chain john roubaix 2025/08/03
+Event                                         Date         Days Miles
+lube                                          2025/08/31     29   551
+lube                                          2026/03/30    213   570
+chain replaced                                2026/05/11    282  1540
 
-speedometer display pat specialized
-Date       Days Miles
-current        99  1447
+new chain john roubaix 2026/05/12
+Event                                         Date         Days Miles
+lube                                          2026/06/05     26   329
+lube                                          2026/07/01     25   432
+lube                                          2026/07/30     29   343
+lube                                          2026/08/25     26   435
+lube                                          2026/09/26     32   412
+lube                                          2026/10/10     14   233
+lube                                          2026/10/19      9   145
+lube                                          2026/11/10     22   234
+                                              current         3    23
+Chain Total                                   current       186  2688
 
-tune up john specialized
-Date       Days Miles
-2025/08/02    200  2261
-2026/05/11    282  1678
-current       179  2672
+Event                                         Date         Days Miles
+clean bike john roubaix                       2024/12/29     71   518
+clean bike john roubaix                       2025/02/27     45   315
+clean bike john roubaix                       2025/05/24     86   963
+clean bike john roubaix                       2025/06/23     46   409
+clean bike john roubaix                       2025/08/02     23   383
+clean bike john roubaix                       2025/08/22     20   333
+clean bike john roubaix                       2026/05/11    262  1143
+clean bike john roubaix                       2026/07/30     80  1127
+clean bike john roubaix                       current       106  1507
+
+Event                                         Date         Days Miles
+new aaa batteries rear light john roubaix     2026/09/17    395  3153
+new aaa batteries rear light john roubaix     2026/10/28     41   549
+new aaa batteries rear light john roubaix     current        15   183
+
+Event                                         Date         Days Miles
+new brake cables john roubaix                 current       186  2688
+
+Event                                         Date         Days Miles
+new gear cables john roubaix                  current       186  2688
+
+Event                                         Date         Days Miles
+new tires john roubaix                        2024/09/20    384  4514
+new tires john roubaix                        current       784  7375
+
+Event                                         Date         Days Miles
+new tires john specalized                     current       157  2296
+
+Event                                         Date         Days Miles
+new tube front john roubaix                   2026/07/08    482  4092
+new tube front john roubaix                   current       121  1770
+
+Event                                         Date         Days Miles
+new tube rear john roubaix                    current       437  3637
+
+Event                                         Date         Days Miles
+speedometer display pat specialized           current       106  1507
+
+Event                                         Date         Days Miles
+tune up john roubaix                          2025/08/02    200  2095
+tune up john roubaix                          2026/05/11    282  1540
+                                              current       186  2688

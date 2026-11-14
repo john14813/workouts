@@ -5,7 +5,8 @@ utility functions for workouts project
 
 from time import perf_counter
 import datetime
-from datetime import timedelta
+from datetime import date, timedelta
+
 
 import math
 import pandas as pd
@@ -60,7 +61,7 @@ def unixday_now():
     return now unixday
     '''
     day_of_now = datetime.datetime.now()
-    unix_days_now = convert_date_to_unixdays(day_of_now)
+    unix_days_now = convert_date_to_unixdate(day_of_now)
     return unix_days_now
 
 def convert_to_mins(hhmmss):
@@ -83,7 +84,16 @@ def convert_to_mins(hhmmss):
 
     return round(retval,2)
 
-def convert_date_to_unixdays(this_date):
+def convert_unixdays_to_date_str(unixdays):
+    '''
+    convert unixdays to a python Date, then return in yyyy/mm/dd str format
+    '''
+    python_date = date(1970, 1, 1) + timedelta(days=unixdays)
+    retval = python_date.strftime('%Y/%m/%d')
+    return retval
+
+
+def convert_date_to_unixdate(this_date):
     '''
     converts a datetime date to number of unixdays (since 1/1/70)
     '''
@@ -131,7 +141,7 @@ def convert_date(date_str):
 
     # unix time unixtime
     python_time = datetime.datetime(yr, month, dom)
-    unixdays = convert_date_to_unixdays(python_time)
+    unixdays = convert_date_to_unixdate(python_time)
 
     # int values
     #retval = {
