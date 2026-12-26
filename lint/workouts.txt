@@ -1,6 +1,4 @@
-************* Module workouts
-workouts.py:1860:8: W0612: Unused variable 'parameter' (unused-variable)
 
 -------------------------------------------------------------------
-Your code has been rated at 9.98/10 (previous run: 10.00/10, -0.02)
+Your code has been rated at 10.00/10 (previous run: 9.98/10, +0.02)
 
