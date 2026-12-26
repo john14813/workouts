@@ -1856,7 +1856,6 @@ def main():
 
         # all take (df) except weight_report(df, weights)
         # and year_month_grid_report takes event bike or walk
-        name = None
         parameter = None
         if ',' in _l:
             name, parameter = _l.split(",", 1)
@@ -1867,7 +1866,7 @@ def main():
         if name == 'weight_report':
             current_func = f"{name}(df, weights)"
         elif name == 'year_month_grid_report':
-            current_func = f"{name}(df, parameter)"
+            current_func = f"{name}(df, {parameter})"
         else:
             current_func = f"{name}(df)"
 
