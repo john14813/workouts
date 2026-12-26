@@ -6,7 +6,8 @@ descr_report
 weight_report
 ### year to date report
 year_to_date_report
-year_month_grid_report
+year_month_grid_report,bike
+year_month_grid_report,walk
 ### year-month totals and year totals
 year_month_report
 #year_week_report

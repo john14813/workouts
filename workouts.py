@@ -56,7 +56,7 @@ from utility import (
 
 # configure pd
 # pd.options.display.max_rows = 9999
-pd.set_option('future.no_silent_downcasting', True)
+#pd.set_option('future.no_silent_downcasting', True)
 pd.set_option('display.max_rows', 10000)
 pd.set_option('display.width', 1000)
 pd.set_option('display.max_columns', 500)
@@ -1325,12 +1325,12 @@ def year_month_report(df):
 
 
 @measure_time
-def year_month_grid_report(df):
+def year_month_grid_report(df, event):
     '''
     year month grid report
     report number of miles in year/month in grid format to allow comparison
     '''
-    print("Year Month Grid Report")
+    print(f"Year Month Grid Report {event}")
     print("============================")
     # gather all years that have any bike miles
     # would be nice to have 2015 in config somewhere?
@@ -1344,7 +1344,8 @@ def year_month_grid_report(df):
 
     # might need other criteria?
     dff = df[
-        (df['Event'] == 'bike') &
+        #(df['Event'] == 'bike') &
+        (df['Event'] == event) &
         #(df['Pat'].isna()) &
         # if i include this, it omits rides where pat rode also.
         # if 1, pat's rides only
@@ -1352,11 +1353,11 @@ def year_month_grid_report(df):
         ]
 
     # grab data from the df to make the report
-    miles_total = (dff[dff['Event'] == 'bike'].groupby(
+    miles_total = (dff[dff['Event'] == event].groupby(
         ['Year', 'Month','Event'])['Miles'].sum().reset_index(name='miles')
         )
 
-    count_total = (df[df['Event'] == 'bike'].groupby(
+    count_total = (df[df['Event'] == event].groupby(
         ['Year', 'Month','Event'])['Miles'].count().reset_index(name='count')
         )
 
@@ -1854,11 +1855,21 @@ def main():
             continue
 
         # all take (df) except weight_report(df, weights)
-        current_func = ''
-        if _l.find('weight_report') == 0:
-            current_func = f"{_l}(df, weights)"
+        # and year_month_grid_report takes event bike or walk
+        name = None
+        parameter = None
+        if ',' in _l:
+            name, parameter = _l.split(",", 1)
         else:
-            current_func = f"{_l}(df)"
+            name = _l
+
+        current_func = ''
+        if name == 'weight_report':
+            current_func = f"{name}(df, weights)"
+        elif name == 'year_month_grid_report':
+            current_func = f"{name}(df, parameter)"
+        else:
+            current_func = f"{name}(df)"
 
         try:
             print(f"calling {current_func}")

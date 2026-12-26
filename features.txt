@@ -145,3 +145,8 @@ oct 2026
 nov 2026
 	- upgraded python to 3.15.2. rebuilt venv accordingly.
 	- enhanced maintenance_report() to show all maintenance events, not just the latest
+
+dec 2026
+	- set up to call year_month_grid_report() with a parameter- bike or walk. 
+	- make change to run_suite.txt to specify walk/bike as a parameter, then handle in the func call
+	
